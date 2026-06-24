@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GitHub 千牛开源项目汇总</title>
+<style>
+  *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+  
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", sans-serif;
+    background: #fafafa;
+    color: #333;
+    line-height: 1.6;
+  }
+
+  .header {
+    background: #c62828;
+    color: #fff;
+    padding: 48px 24px 40px;
+    text-align: center;
+  }
+  .header h1 {
+    font-size: 32px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+  }
+  .header p {
+    font-size: 15px;
+    opacity: 0.85;
+    font-weight: 300;
+  }
+
+  .stats-bar {
+    max-width: 900px;
+    margin: -20px auto 0;
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 0 16px;
+  }
+  .stat-card {
+    background: #fff;
+    border-radius: 10px;
+    padding: 18px 28px;
+    text-align: center;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+    min-width: 120px;
+  }
+  .stat-card .num {
+    font-size: 28px;
+    font-weight: 700;
+    color: #c62828;
+  }
+  .stat-card .label {
+    font-size: 13px;
+    color: #888;
+    margin-top: 2px;
+  }
+
+  .container {
+    max-width: 960px;
+    margin: 36px auto 60px;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(420px, 1fr));
+    gap: 20px;
+  }
+
+  .project-card {
+    background: #fff;
+    border-radius: 12px;
+    padding: 24px;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.05);
+    border: 1px solid #f0f0f0;
+    transition: transform 0.15s, box-shadow 0.15s;
+    display: flex;
+    flex-direction: column;
+    text-decoration: none;
+    color: inherit;
+  }
+  .project-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 24px rgba(198,40,40,0.12);
+    border-color: #ffcdd2;
+  }
+
+  .card-top {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 12px;
+  }
+  .icon {
+    width: 40px; height: 40px;
+    background: #c62828;
+    color: #fff;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    font-weight: 700;
+    flex-shrink: 0;
+  }
+  .project-name {
+    font-size: 17px;
+    font-weight: 700;
+    color: #c62828;
+    word-break: break-all;
+  }
+  .project-repo {
+    font-size: 13px;
+    color: #999;
+    margin-top: 2px;
+  }
+
+  .desc {
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 14px;
+    flex: 1;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+
+  .tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 14px;
+  }
+  .tag {
+    font-size: 11px;
+    padding: 3px 10px;
+    border-radius: 20px;
+    font-weight: 500;
+  }
+  .tag-lang {
+    background: #fce4ec;
+    color: #c62828;
+  }
+  .tag-license {
+    background: #e8f5e9;
+    color: #2e7d32;
+  }
+  .tag-stars {
+    background: #fff3e0;
+    color: #e65100;
+  }
+  .tag-alibaba {
+    background: #ffebee;
+    color: #b71c1c;
+    font-weight: 700;
+  }
+
+  .card-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-top: 1px solid #f5f5f5;
+    padding-top: 12px;
+    font-size: 13px;
+  }
+  .star-count {
+    color: #e65100;
+    font-weight: 600;
+  }
+  .visit-link {
+    color: #c62828;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+  }
+  .visit-link::after {
+    content: "→";
+    font-size: 14px;
+  }
+
+  .footer {
+    text-align: center;
+    padding: 32px 16px;
+    color: #aaa;
+    font-size: 12px;
+    border-top: 1px solid #eee;
+  }
+
+  @media (max-width: 500px) {
+    .container { grid-template-columns: 1fr; padding: 0 12px; }
+    .header h1 { font-size: 24px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <h1>GitHub 千牛开源项目</h1>
+  <p>与千牛相关的开源项目汇总 · 数据来源 GitHub · 2026-06</p>
+</div>
+
+<div class="stats-bar">
+  <div class="stat-card"><div class="num">7</div><div class="label">收录项目</div></div>
+  <div class="stat-card"><div class="num">4</div><div class="label">涉及语言</div></div>
+  <div class="stat-card"><div class="num">3</div><div class="label">主要类别</div></div>
+</div>
+
+<div class="container">
+
+  <a class="project-card" href="https://github.com/alibaba/tblive" target="_blank">
+    <div class="card-top">
+      <div class="icon">A</div>
+      <div>
+        <div class="project-name">alibaba / tblive</div>
+        <div class="project-repo">阿里巴巴官方开源</div>
+      </div>
+    </div>
+    <div class="desc">千牛主播，阿里巴巴开源的PC端直播采集与推流整体解决方案。基于OBS Studio深度定制，引入统一登录SDK支持淘宝账号验证，更好地支持淘系WebView页面，广泛应用于淘宝直播场景。</div>
+    <div class="tags">
+      <span class="tag tag-alibaba">官方</span>
+      <span class="tag tag-lang">C++</span>
+      <span class="tag tag-license">GPL-3.0</span>
+      <span class="tag tag-stars">137 Stars</span>
+    </div>
+    <div class="card-bottom">
+      <span class="star-count">⭐ 137</span>
+      <span class="visit-link">访问项目</span>
+    </div>
+  </a>
+
+  <a class="project-card" href="https://github.com/cs-lazy-tools/ChatGPT-On-CS" target="_blank">
+    <div class="card-top">
+      <div class="icon">C</div>
+      <div>
+        <div class="project-name">cs-lazy-tools / ChatGPT-On-CS</div>
+        <div class="project-repo">金销数据云</div>
+      </div>
+    </div>
+    <div class="desc">专业通用电商SaaS智能客服平台，基于大语言模型（LLM）打造。无缝对接千牛、微信、抖音、拼多多、小红书、京东、京麦等多平台统一管理，支持GPT/通义千问/DeepSeek等模型，含知识库定制和插件系统。</div>
+    <div class="tags">
+      <span class="tag tag-lang">TypeScript</span>
+      <span class="tag tag-license">AGPL-3.0</span>
+    </div>
+    <div class="card-bottom">
+      <span class="star-count">⭐ 热门前沿</span>
+      <span class="visit-link">访问项目</span>
+    </div>
+  </a>
+
+  <a class="project-card" href="https://github.com/tmwgsicp/dify-on-qianniu" target="_blank">
+    <div class="card-top">
+      <div class="icon">D</div>
+      <div>
+        <div class="project-name">tmwgsicp / dify-on-qianniu</div>
+        <div class="project-repo">千牛智能客服机器人</div>
+      </div>
+    </div>
+    <div class="desc">基于Clicknium和Dify的轻量千牛智能客服机器人。通过RPA技术自动监测千牛客服消息，结合AI智能回复，实现7×24小时无人值守客服。约380行Python代码，支持扩展到京东、拼多多等平台。</div>
+    <div class="tags">
+      <span class="tag tag-lang">Python</span>
+      <span class="tag tag-license">MIT</span>
+      <span class="tag tag-stars">61 Stars</span>
+    </div>
+    <div class="card-bottom">
+      <span class="star-count">⭐ 61</span>
+      <span class="visit-link">访问项目</span>
+    </div>
+  </a>
+
+  <a class="project-card" href="https://github.com/foryaoyaohoother/chatGPT_auto_msg_multiPlat" target="_blank">
+    <div class="card-top">
+      <div class="icon">M</div>
+      <div>
+        <div class="project-name">foryaoyaohoother / chatGPT_auto_msg_multiPlat</div>
+        <div class="project-repo">多平台AI客服</div>
+      </div>
+    </div>
+    <div class="desc">核心代码开源的电商/社交多平台自动AI智能客服机器人。支持千牛、微信、拼多多、抖店、京东等平台接入，可接入任何大模型。千牛工作台已完整对接，含PySide6可视化GUI界面。</div>
+    <div class="tags">
+      <span class="tag tag-lang">Python</span>
+      <span class="tag tag-license">开源</span>
+    </div>
+    <div class="card-bottom">
+      <span class="star-count">⭐ 千牛完整对接</span>
+      <span class="visit-link">访问项目</span>
+    </div>
+  </a>
+
+  <a class="project-card" href="https://github.com/renchengxiaoqiang/openbot" target="_blank">
+    <div class="card-top">
+      <div class="icon">O</div>
+      <div>
+        <div class="project-name">renchengxiaoqiang / openbot</div>
+        <div class="project-repo">千牛智能客服+自动发货</div>
+      </div>
+    </div>
+    <div class="desc">专为淘宝千牛打造的AI客服机器人，实现千牛7×24小时自动化值守。接入DeepSeek及阿里通义千问AI大模型。支持多账号、图文消息、自动发货、催付卡片、核对卡片、转接人工等功能。</div>
+    <div class="tags">
+      <span class="tag tag-lang">易语言/其他</span>
+      <span class="tag tag-license">开源</span>
+    </div>
+    <div class="card-bottom">
+      <span class="star-count">⭐ 自动发货</span>
+      <span class="visit-link">访问项目</span>
+    </div>
+  </a>
+
+  <a class="project-card" href="https://github.com/renjiu13/picgo-plugin-qn-uploader" target="_blank">
+    <div class="card-top">
+      <div class="icon">P</div>
+      <div>
+        <div class="project-name">renjiu13 / picgo-plugin-qn-uploader</div>
+        <div class="project-repo">图床上传插件</div>
+      </div>
+    </div>
+    <div class="desc">淘宝店铺千牛30G CDN加速图片空间PicGo上传插件。利用千牛卖家中心的图片空间作为图床，阿里云对象存储，加载速度在20ms内，兼容PicGo和PicList。需千牛Cookie及相册ID配置。</div>
+    <div class="tags">
+      <span class="tag tag-lang">JavaScript</span>
+      <span class="tag tag-license">开源</span>
+    </div>
+    <div class="card-bottom">
+      <span class="star-count">⭐ CDN加速</span>
+      <span class="visit-link">访问项目</span>
+    </div>
+  </a>
+
+  <a class="project-card" href="https://github.com/Crisp0015/AI-Customer-Service" target="_blank">
+    <div class="card-top">
+      <div class="icon">A</div>
+      <div>
+        <div class="project-name">Crisp0015 / AI-Customer-Service</div>
+        <div class="project-repo">多平台AI客服</div>
+      </div>
+    </div>
+    <div class="desc">为企业降低成本的AI客服工具，支持千牛、企业微信、微信、抖店、拼多多、京麦、抖音私信、小红书私信、千帆等多平台。支持AI主动转人工、知识库定制、多店铺AI设置等功能。</div>
+    <div class="tags">
+      <span class="tag tag-lang">多语言</span>
+      <span class="tag tag-license">AGPL-3.0</span>
+    </div>
+    <div class="card-bottom">
+      <span class="star-count">⭐ 多平台</span>
+      <span class="visit-link">访问项目</span>
+    </div>
+  </a>
+
+</div>
+
+<div class="footer">
+  Generated by Marvis · 数据来源 GitHub · 收录时间 2026-06-24
+</div>
+
+</body>
+</html>

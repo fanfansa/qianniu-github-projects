@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GitHub 千牛相关开源项目</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+    background: #fafafa;
+    color: #333;
+    line-height: 1.6;
+  }
+  .header {
+    background: #e60012;
+    padding: 48px 0 40px;
+    text-align: center;
+  }
+  .header h1 {
+    color: #fff;
+    font-size: 28px;
+    font-weight: 600;
+    letter-spacing: 2px;
+  }
+  .header p {
+    color: rgba(255,255,255,0.85);
+    font-size: 14px;
+    margin-top: 10px;
+    letter-spacing: 1px;
+  }
+  .container {
+    max-width: 880px;
+    margin: 0 auto;
+    padding: 32px 20px 60px;
+  }
+  .stats-bar {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-bottom: 36px;
+  }
+  .stat-item {
+    text-align: center;
+  }
+  .stat-num {
+    font-size: 36px;
+    font-weight: 700;
+    color: #e60012;
+  }
+  .stat-label {
+    font-size: 13px;
+    color: #999;
+    margin-top: 2px;
+  }
+  .project-card {
+    background: #fff;
+    border: 1px solid #eee;
+    border-radius: 6px;
+    padding: 22px 26px;
+    margin-bottom: 16px;
+    transition: all 0.2s ease;
+    position: relative;
+    overflow: hidden;
+  }
+  .project-card::before {
+    content: '';
+    position: absolute;
+    left: 0; top: 0; bottom: 0;
+    width: 4px;
+    background: #e60012;
+    border-radius: 0 3px 3px 0;
+  }
+  .project-card:hover {
+    box-shadow: 0 4px 20px rgba(230,0,18,0.08);
+    transform: translateY(-1px);
+  }
+  .project-card h3 {
+    font-size: 17px;
+    font-weight: 600;
+    margin-bottom: 8px;
+  }
+  .project-card h3 a {
+    color: #333;
+    text-decoration: none;
+    transition: color 0.15s;
+  }
+  .project-card h3 a:hover {
+    color: #e60012;
+  }
+  .project-card .desc {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 12px;
+    line-height: 1.6;
+  }
+  .project-card .meta {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+  .tag {
+    display: inline-block;
+    padding: 3px 10px;
+    background: #fff0f1;
+    color: #e60012;
+    font-size: 12px;
+    border-radius: 3px;
+    border: 1px solid #ffd4d7;
+  }
+  .lang {
+    font-size: 12px;
+    color: #aaa;
+  }
+  .card-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 13px;
+    color: #e60012;
+    text-decoration: none;
+    margin-left: auto;
+    font-weight: 500;
+    transition: opacity 0.15s;
+  }
+  .card-link:hover {
+    opacity: 0.8;
+  }
+  .card-link svg {
+    width: 14px;
+    height: 14px;
+  }
+  .footer {
+    text-align: center;
+    padding: 24px;
+    color: #bbb;
+    font-size: 12px;
+  }
+  .footer span { color: #e60012; }
+  .divider {
+    border: none;
+    border-top: 1px solid #eee;
+    margin: 40px 0 20px;
+  }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <h1>千牛 · GitHub 开源项目</h1>
+  <p>QIANNIU OPEN SOURCE PROJECTS ON GITHUB</p>
+</div>
+
+<div class="container">
+
+  <div class="stats-bar">
+    <div class="stat-item">
+      <div class="stat-num">9</div>
+      <div class="stat-label">收录项目</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-num">6</div>
+      <div class="stat-label">涉及语言</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-num">2,535+</div>
+      <div class="stat-label">最高 Stars</div>
+    </div>
+  </div>
+
+  <div class="project-card">
+    <h3><a href="https://github.com/cs-lazy-tools/ChatGPT-On-CS" target="_blank">ChatGPT-On-CS · 懒人客服</a></h3>
+    <p class="desc">基于大语言模型的智能客服系统，支持千牛、微信、抖店、拼多多、小红书等多平台接入，支持文本/语音/图片处理，可基于自有知识库定制企业 AI 应用。</p>
+    <div class="meta">
+      <span class="tag">AI客服</span>
+      <span class="tag">多平台</span>
+      <span class="lang">TypeScript</span>
+      <span class="lang">★ 2,535+</span>
+      <a class="card-link" href="https://github.com/cs-lazy-tools/ChatGPT-On-CS" target="_blank">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M10 6V4h4v2h2a2 2 0 012 2v10a2 2 0 01-2 2H8a2 2 0 01-2-2V8a2 2 0 012-2h2zm0 2H8v10h8V8h-2v2h-4V8z"/></svg>
+        访问项目
+      </a>
+    </div>
+  </div>
+
+  <div class="project-card">
+    <h3><a href="https://github.com/tmwgsicp/dify-on-qianniu" target="_blank">Dify-on-Qianniu · 千牛智能客服机器人</a></h3>
+    <p class="desc">基于 Clicknium RPA 和 Dify AI 的轻量千牛智能客服机器人，实时监测客服消息、AI 智能回复、自动分流转人工，支持扩展到京东/拼多多等平台。</p>
+    <div class="meta">
+      <span class="tag">RPA自动化</span>
+      <span class="tag">AI客服</span>
+      <span class="lang">Python</span>
+      <a class="card-link" href="https://github.com/tmwgsicp/dify-on-qianniu" target="_blank">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M10 6V4h4v2h2a2 2 0 012 2v10a2 2 0 01-2 2H8a2 2 0 01-2-2V8a2 2 0 012-2h2zm0 2H8v8h10V8h-2v2h-4V8z"/></svg>
+        访问项目
+      </a>
+    </div>
+  </div>
+
+  <div class="project-card">
+    <h3><a href="https://github.com/foryaoyaohoother/chatGPT_auto_msg_multiPlat" target="_blank">chatGPT_auto_msg_multiPlat · 多平台AI客服</a></h3>
+    <p class="desc">电商社交多平台自动 AI 智能客服机器人，支持千牛/微信/拼多多/抖店/京东等多平台接入，可接入 GPT/GLM/千问等多种大模型，配备 PySide6 可视化界面。</p>
+    <div class="meta">
+      <span class="tag">AI客服</span>
+      <span class="tag">多平台</span>
+      <span class="lang">Python</span>
+      <a class="card-link" href="https://github.com/foryaoyaohoother/chatGPT_auto_msg_multiPlat" target="_blank">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M10 6V4h4v2h2a2 2 0 012 2v10a2 2 0 01-2 2H8a2 2 0 01-2-2V8a2 2 0 012-2h2zm0 2H8v8h10V8h-2v2h-4V8z"/></svg>
+        访问项目
+      </a>
+    </div>
+  </div>
+
+  <div class="project-card">
+    <h3><a href="https://github.com/alibaba/tblive" target="_blank">tblive · 千牛主播（阿里巴巴官方）</a></h3>
+    <p class="desc">阿里巴巴开源项目，千牛主播 PC 端直播采集和推流整体解决方案，基于 OBS Studio 定制，支持淘宝账号验证及淘系 WebView 页面，广泛应用于淘宝直播。</p>
+    <div class="meta">
+      <span class="tag">直播推流</span>
+      <span class="tag">Alibaba官方</span>
+      <span class="lang">C++/Qt</span>
+      <span class="lang">★ 137+</span>
+      <a class="card-link" href="https://github.com/alibaba/tblive" target="_blank">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M10 6V4h4v2h2a2 2 0 012 2v10a2 2 0 01-2 2H8a2 2 0 01-2-2V8a2 2 0 012-2h2zm0 2H8v8h10V8h-2v2h-4V8z"/></svg>
+        访问项目
+      </a>
+    </div>
+  </div>
+
+  <div class="project-card">
+    <h3><a href="https://github.com/renchengxiaoqiang/openbot" target="_blank">OpenBot · 千牛收发消息/自动发货</a></h3>
+    <p class="desc">开源千牛自动化工具，支持收发消息（文字+图片）、自动发货等功能，通过模拟操作实现千牛客户端自动化。</p>
+    <div class="meta">
+      <span class="tag">自动发货</span>
+      <span class="tag">消息收发</span>
+      <span class="lang">易语言/Python</span>
+      <a class="card-link" href="https://github.com/renchengxiaoqiang/openbot" target="_blank">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M10 6V4h4v2h2a2 2 0 012 2v10a2 2 0 01-2 2H8a2 2 0 01-2-2V8a2 2 0 012-2h2zm0 2H8v8h10V8h-2v2h-4V8z"/></svg>
+        访问项目
+      </a>
+    </div>
+  </div>
+
+  <div class="project-card">
+    <h3><a href="https://github.com/chinaYHG/qianniu" target="_blank">qianniu · Clicknium 自动化千牛客户端</a></h3>
+    <p class="desc">使用 Python + Clicknium 库实现千牛桌面端自动化操作，支持 UI 元素定位录制，可无缝衔接桌面和 Web 应用自动化场景。</p>
+    <div class="meta">
+      <span class="tag">UI自动化</span>
+      <span class="tag">Clicknium</span>
+      <span class="lang">Python</span>
+      <a class="card-link" href="https://github.com/chinaYHG/qianniu" target="_blank">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M10 6V4h4v2h2a2 2 0 012 2v10a2 2 0 01-2 2H8a2 2 0 01-2-2V8a2 2 0 012-2h2zm0 2H8v8h10V8h-2v2h-4V8z"/></svg>
+        访问项目
+      </a>
+    </div>
+  </div>
+
+  <div class="project-card">
+    <h3><a href="https://github.com/super-ilad1/Taobao-product-batch-edit" target="_blank">Taobao-product-batch-edit · 千牛智能批量编辑</a></h3>
+    <p class="desc">基于 Python Selenium 的淘宝千牛批量编辑工具，支持批量修改商品主图、价格、名称等，高度定制化，秒杀市面服务商产品。</p>
+    <div class="meta">
+      <span class="tag">批量编辑</span>
+      <span class="tag">Selenium</span>
+      <span class="lang">Python</span>
+      <a class="card-link" href="https://github.com/super-ilad1/Taobao-product-batch-edit" target="_blank">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M10 6V4h4v2h2a2 2 0 012 2v10a2 2 0 01-2 2H8a2 2 0 01-2-2V8a2 2 0 012-2h2zm0 2H8v8h10V8h-2v2h-4V8z"/></svg>
+        访问项目
+      </a>
+    </div>
+  </div>
+
+  <div class="project-card">
+    <h3><a href="https://github.com/HDD7/Batch-export-of-Qianniu-chat-history" target="_blank">千牛客服聊天记录导出器</a></h3>
+    <p class="desc">油猴脚本，自动导出千牛网页版所有客户聊天记录为 JSON 并打包 ZIP，支持自定义导出数量、实时进度显示，操作简单稳定可靠。</p>
+    <div class="meta">
+      <span class="tag">数据导出</span>
+      <span class="tag">油猴脚本</span>
+      <span class="lang">JavaScript</span>
+      <a class="card-link" href="https://github.com/HDD7/Batch-export-of-Qianniu-chat-history" target="_blank">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M10 6V4h4v2h2a2 2 0 012 2v10a2 2 0 01-2 2H8a2 2 0 01-2-2V8a2 2 0 012-2h2zm0 2H8v8h10V8h-2v2h-4V8z"/></svg>
+        访问项目
+      </a>
+    </div>
+  </div>
+
+  <div class="project-card">
+    <h3><a href="https://github.com/yi-ge/ChatGPT-On-CS" target="_blank">ChatGPT-On-CS · 多平台AI客服（yi-ge版）</a></h3>
+    <p class="desc">基于大模型的智能对话客服工具，支持千牛/微信/抖音/小红书/知乎等多平台，可选 GPT3.5/GPT4.0 等模型，支持基于自有知识库定制企业应用。</p>
+    <div class="meta">
+      <span class="tag">AI客服</span>
+      <span class="tag">多平台</span>
+      <span class="lang">TypeScript</span>
+      <a class="card-link" href="https://github.com/yi-ge/ChatGPT-On-CS" target="_blank">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M10 6V4h4v2h2a2 2 0 012 2v10a2 2 0 01-2 2H8a2 2 0 01-2-2V8a2 2 0 012-2h2zm0 2H8v8h10V8h-2v2h-4V8z"/></svg>
+        访问项目
+      </a>
+    </div>
+  </div>
+
+  <hr class="divider">
+
+  <div class="footer">
+    数据来源 <span>GitHub</span> · 检索于 2026-06-24 · 千牛开源生态概览
+  </div>
+
+</div>
+
+</body>
+</html>
